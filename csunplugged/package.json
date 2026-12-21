@@ -37,7 +37,7 @@
         "sass": "1.99.0",
         "scratchblocks": "3.6.4",
         "vinyl-buffer": "1.0.1",
-        "yargs": "17.7.2"
+        "yargs": "18.2.1"
     },
     "engines": {
         "node": ">=8"
